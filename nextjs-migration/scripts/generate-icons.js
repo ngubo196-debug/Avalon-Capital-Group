@@ -1,51 +1,43 @@
+// Regenerates every favicon and app icon from public/favicon.svg (the ADA A mark master).
+// Run: node scripts/generate-icons.js
 const sharp = require('sharp');
 const fs = require('fs');
 const path = require('path');
 
-const SOURCE  = path.join(__dirname, '..', 'public', 'favicon.svg');
-const PUBLIC  = path.join(__dirname, '..', 'public');
-const APP_DIR = path.join(__dirname, '..', 'app');
+const ROOT    = path.join(__dirname, '..');
+const SOURCE  = path.join(ROOT, 'public', 'favicon.svg');
+const APP_DIR = path.join(ROOT, 'app');
+const ICONS   = path.join(ROOT, 'public', 'icons');
 
-const SIZES = [
-  { name: 'favicon-16x16.png',    size: 16  },
-  { name: 'favicon-32x32.png',    size: 32  },
-  { name: 'apple-touch-icon.png', size: 180 },
-  { name: 'icon-192.png',         size: 192 },
-  { name: 'icon-512.png',         size: 512 },
-];
-
-function buildIco(pngBuffer, w, h) {
-  const dataOffset = 6 + 16;
-  const hdr = Buffer.alloc(6);
-  hdr.writeUInt16LE(0, 0);
-  hdr.writeUInt16LE(1, 2);
-  hdr.writeUInt16LE(1, 4);
-
-  const entry = Buffer.alloc(16);
-  entry.writeUInt8(w >= 256 ? 0 : w, 0);
-  entry.writeUInt8(h >= 256 ? 0 : h, 1);
-  entry.writeUInt8(0, 2);
-  entry.writeUInt8(0, 3);
-  entry.writeUInt16LE(1,  4);
-  entry.writeUInt16LE(32, 6);
-  entry.writeUInt32LE(pngBuffer.length, 8);
-  entry.writeUInt32LE(dataOffset,       12);
-
-  return Buffer.concat([hdr, entry, pngBuffer]);
+async function render(svg, size) {
+  return sharp(svg, { density: Math.max(72, size * 4) }).resize(size, size).png().toBuffer();
 }
 
 async function main() {
+  // pngToIco is an ES module default export in v3
+  const pngToIco = (await import('png-to-ico')).default;
   const svg = fs.readFileSync(SOURCE);
+  // Full-bleed variant: same artwork, no rounded corners (square edge to edge).
+  const squareSvg = Buffer.from(svg.toString().replace(' rx="14"', ''));
 
-  for (const { name, size } of SIZES) {
-    await sharp(svg).resize(size, size).png().toFile(path.join(PUBLIC, name));
-    console.log(`  ✓ ${name} (${size}x${size})`);
-  }
+  fs.mkdirSync(ICONS, { recursive: true });
 
-  const png32 = await sharp(svg).resize(32, 32).png().toBuffer();
-  const ico   = buildIco(png32, 32, 32);
+  const ico = await pngToIco(await Promise.all([16, 32, 48].map(s => render(svg, s))));
   fs.writeFileSync(path.join(APP_DIR, 'favicon.ico'), ico);
-  console.log('  ✓ favicon.ico (32x32 ICO with embedded PNG)');
+  console.log('  ok app/favicon.ico (16, 32, 48)');
+
+  fs.writeFileSync(path.join(APP_DIR, 'icon.png'), await render(svg, 512));
+  console.log('  ok app/icon.png (512x512)');
+
+  // flatten guarantees no transparency
+  const apple = await sharp(await render(squareSvg, 180)).flatten({ background: '#1a1a18' }).png().toBuffer();
+  fs.writeFileSync(path.join(APP_DIR, 'apple-icon.png'), apple);
+  console.log('  ok app/apple-icon.png (180x180, full bleed)');
+
+  for (const size of [192, 512]) {
+    fs.writeFileSync(path.join(ICONS, `icon-${size}.png`), await render(svg, size));
+    console.log(`  ok public/icons/icon-${size}.png`);
+  }
 }
 
 main().catch(err => { console.error(err); process.exit(1); });

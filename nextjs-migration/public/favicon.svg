@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72">
-  <rect width="72" height="72" rx="14" ry="14" fill="#141414"/>
-  <polygon points="36,4 68,62 4,62" fill="#C9A84C"/>
-  <polygon points="36,34 48,62 24,62" fill="#141414"/>
-  <polygon points="36,30 40,38 32,38" fill="#141414"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><rect width="64" height="64" rx="14" fill="#1a1a18"/><path fill="#ffffff" transform="translate(3.526041666666668 6.276041666666668) scale(0.057291666666666664)" d="M470 65 L890 822 Q905 832 932 832 L765 832 L458.5 212 Q450.5 200 442.5 214 L245 735 Q250 822 340 832 L62 832 Z"/></svg>

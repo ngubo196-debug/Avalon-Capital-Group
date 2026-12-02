@@ -8,12 +8,13 @@ export const metadata: Metadata = {
   description:
     'Avalon Capital Group is a South African business ecosystem operating through Vantara (premium acquisition brokerage) and ADA (AI-powered digital infrastructure). We structure deals, build digital systems, and create compounding value.',
   icons: {
+    // favicon.ico is added by Next's file convention; the rest are listed here
+    // because an explicit icons entry overrides the icon.png and apple-icon.png conventions.
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
-      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
-      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/icon.png', type: 'image/png', sizes: '512x512' },
     ],
-    apple: { url: '/apple-touch-icon.png', sizes: '180x180' },
+    apple: { url: '/apple-icon.png', sizes: '180x180', type: 'image/png' },
   },
   openGraph: {
     type: 'website',
@@ -35,10 +36,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="author" content="Avalon Capital Group" />
         <meta name="google-site-verification" content="xakG5wb8pmc22WJRC2LrpUiq5hJo1lErDmrOzsi-F1U" />
-
-        {/* Favicon */}
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
         {/* Organization JSON-LD */}
         <script
