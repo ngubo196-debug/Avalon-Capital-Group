@@ -12,6 +12,7 @@ const VCARD = [
   'TEL;TYPE=CELL,VOICE:+27712205313',
   'EMAIL:luyanda@avaloncapitalgroup.co.za',
   'URL:https://adagrowth.co.za',
+  'URL;TYPE=LinkedIn:https://www.linkedin.com/in/luyanda-ngubo',
   'ADR;TYPE=WORK:;;;Pietermaritzburg;KwaZulu-Natal;;South Africa',
   'END:VCARD',
   '',
