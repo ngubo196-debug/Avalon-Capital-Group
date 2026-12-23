@@ -19,6 +19,7 @@ const WORKED_WITH: { name: string; src: string; w: number; h: number; href?: str
   { name: "Jeremiah's Auto", src: '/assets/card/jeremiahs.png', w: 692, h: 182, href: 'https://www.jeremiahsauto.co.za' },
   { name: 'Emerald Auto', src: '/assets/card/emerald.png', w: 320, h: 80, href: 'https://www.emeraldautopmb.co.za' },
   { name: 'Meridian Digital', src: '/assets/card/meridian.png', w: 202, h: 311, href: 'https://www.meridiandigital.co.za' },
+  { name: 'Vantara', src: '/assets/vantara/logo-mark-ink.png', w: 204, h: 185, href: 'https://www.avaloncapitalgroup.co.za/vantara' },
 ];
 
 const CSS = `
