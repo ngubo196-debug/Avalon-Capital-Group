@@ -30,7 +30,7 @@ const nextConfig = {
       { source: '/ada',            destination: ADA,                 statusCode: 301 },
       { source: '/ada/:path*',     destination: `${ADA}/:path*`,     statusCode: 301 },
       { source: '/audit',          destination: `${ADA}/contact`,    statusCode: 301 },
-      { source: '/offers',         destination: `${ADA}/offers`,     statusCode: 301 },
+      { source: '/offers',         destination: `${ADA}/#pricing`,    statusCode: 301 },
       { source: '/insights',       destination: `${ADA}/insights`,   statusCode: 301 },
     ];
   },

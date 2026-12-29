@@ -5,20 +5,20 @@ import PhilosophyGrid from './components/PhilosophyGrid';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Avalon Capital Group | South African Business Group',
-  description: 'Avalon Capital Group is a South African business group. Vantara advises vehicle buyers, and ADA is the group marketing and systems division.',
+  title: 'Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
+  description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
   alternates: { canonical: 'https://www.avaloncapitalgroup.co.za' },
   openGraph: {
     type: 'website',
     url: 'https://www.avaloncapitalgroup.co.za',
-    title: 'Avalon Capital Group | South African Business Group',
-    description: 'Avalon Capital Group is a South African business group. Vantara advises vehicle buyers, and ADA is the group marketing and systems division.',
+    title: 'Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
+    description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
     images: ['/og-image.jpg'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Avalon Capital Group | South African Business Group',
-    description: 'Avalon Capital Group is a South African business group. Vantara advises vehicle buyers, and ADA is the group marketing and systems division.',
+    title: 'Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
+    description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
   },
 };
 
@@ -104,7 +104,7 @@ export default function Home() {
           <div className="hero-line" aria-hidden="true"></div>
           <p className="hero-eyebrow">Avalon Capital Group</p>
           <h1 className="hero-title">One group.<br /><em>Two businesses.</em></h1>
-          <p className="hero-subtitle" style={{maxWidth:'560px'}}>Vantara sources vehicles for buyers. ADA builds websites and systems that get businesses found.</p>
+          <p className="hero-subtitle" style={{maxWidth:'560px'}}>ADA brings businesses more customers with ads, websites and business systems. Vantara helps people buy vehicles in South Africa.</p>
           <div className="hero-actions">
             <Link className="btn-primary" href="/contact" style={{color:'#141414'}}>Start a Conversation</Link>
             <Link className="btn-ghost" href="/about">Our Structure</Link>
@@ -120,19 +120,19 @@ export default function Home() {
         <section aria-labelledby="portfolio-heading">
           <div className="section-label">The Group</div>
           <h2 className="section-title" id="portfolio-heading">What each<br /><em>one does.</em></h2>
-          <p className="section-body">Two active divisions, run by the same person, with a third on the way. Vantara works for vehicle buyers. ADA works for businesses that want more customers.</p>
+          <p className="section-body">Both are run by the same person, with a third on the way. ADA works for businesses that want more customers. Vantara works for people buying a vehicle.</p>
 
           <div className="structure-grid">
             <Link className="structure-cell" href="/vantara" style={{cursor:'pointer'}}>
-              <div className="cell-type">Vehicle Acquisition Advisory</div>
+              <div className="cell-type">Help Buying a Vehicle</div>
               <div className="cell-name">Vantara</div>
-              <div className="cell-desc">Sources, verifies, and negotiates vehicle purchases for buyers, in South Africa or from abroad.</div>
+              <div className="cell-desc">Finds the vehicle, checks it, negotiates the price and sorts out the paperwork. For buyers in South Africa or coming from abroad.</div>
               <span className="cell-link">See how it works</span>
             </Link>
             <a className="structure-cell" href="https://adagrowth.co.za" style={{cursor:'pointer'}}>
-              <div className="cell-type">Marketing &amp; Systems Division</div>
+              <div className="cell-type">Ads, Websites &amp; Systems</div>
               <div className="cell-name">ADA</div>
-              <div className="cell-desc">The group&apos;s marketing and systems division. Websites, search visibility, and business systems for companies that want more customers. Lives at adagrowth.co.za.</div>
+              <div className="cell-desc">Google and Facebook ads, Google listings, websites, and systems that keep jobs, quotes and stock in one place.</div>
               <span className="cell-link">Visit adagrowth.co.za</span>
             </a>
             <div className="structure-cell" style={{opacity:0.55, cursor:'default', pointerEvents:'none'}}>
@@ -146,9 +146,9 @@ export default function Home() {
         <div className="divider"></div>
 
         <section aria-labelledby="philosophy-heading">
-          <div className="section-label">Our Philosophy</div>
-          <h2 className="section-title" id="philosophy-heading">We help first.<br /><em>We transact second.</em></h2>
-          <p className="section-body">Every engagement begins with understanding, not selling. Whether it&apos;s a vehicle or a digital system, the process starts with listening.</p>
+          <div className="section-label">How We Work</div>
+          <h2 className="section-title" id="philosophy-heading">We listen first.<br /><em>Then we do the work.</em></h2>
+          <p className="section-body">Tell us what you need, whether it&apos;s a vehicle or more customers. If we&apos;re not the right people for it, we&apos;ll say so.</p>
 
           <PhilosophyGrid />
         </section>
@@ -157,7 +157,7 @@ export default function Home() {
           <div style={{border:'1px solid var(--border)', padding:'64px 40px', maxWidth:'600px', margin:'0 auto'}}>
             <div className="section-label" style={{justifyContent:'center', marginBottom:'20px'}}>Work With Us</div>
             <h2 style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'34px', fontWeight:300, marginBottom:'16px'}} id="cta-home">Ready to begin?</h2>
-            <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, marginBottom:'32px'}}>Whether it&apos;s a vehicle or a digital system, start with a conversation.</p>
+            <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, marginBottom:'32px'}}>Whether it&apos;s a vehicle or more customers, start with a conversation.</p>
             <Link className="btn-primary" href="/contact" style={{color:'#141414'}}>Get in Touch</Link>
           </div>
         </section>

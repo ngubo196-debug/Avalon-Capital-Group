@@ -5,8 +5,8 @@ import ScrollReveal from '../components/ScrollReveal';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Avalon Capital Group | South African Business Group | KZN',
-  description: 'ACG is a KZN-based holding group with two operating divisions: Vantara for vehicle acquisition advisory and ADA for marketing and systems. Registered, local, and run by one accountable founder.',
+  title: 'About Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
+  description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa. Founded and run by Luyanda Ngubo.',
   alternates: { canonical: 'https://www.avaloncapitalgroup.co.za/about' },
 };
 
@@ -25,7 +25,15 @@ export default function About() {
                 name: 'What is Avalon Capital Group?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Avalon Capital Group is a South African business group operating through two divisions. Vantara handles vehicle acquisition advisory, sourcing and negotiating vehicle purchases for buyers in South Africa or from abroad. ADA builds digital infrastructure for businesses, websites that rank on Google, convert visitors into clients, and keep working without ongoing ad spend. The group is based in KwaZulu-Natal and operates across South Africa.',
+                  text: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa. Avalon Capital Group (Pty) Ltd is the registered company behind both.',
+                },
+              },
+              {
+                '@type': 'Question',
+                name: 'Is Avalon Capital Group an investment company or a brokerage?',
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: 'No. The name can sound that way, but Avalon Capital Group is not an investment company or a brokerage. We do not manage money, take investments or sell financial products. We run two businesses: ADA, which does ads, websites and business systems, and Vantara, which helps people buy vehicles.',
                 },
               },
               {
@@ -33,7 +41,7 @@ export default function About() {
                 name: 'Who is behind ACG?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Avalon Capital Group was founded by Luyanda Ngubo, a KwaZulu-Natal operator with a background spanning automotive dealership operations, commodity brokerage, and direct business development. Avalon was built on the thesis that a deal ecosystem - where each venture feeds the next - is more resilient and more valuable than a single business. Luyanda runs both divisions directly, which means every client engagement at Vantara and ADA has the same person accountable for the outcome.',
+                  text: 'Luyanda Ngubo, the founder. He spent three years selling cars on a dealership floor in Pietermaritzburg before starting the group. He runs ADA and Vantara himself, so you deal with the same person throughout.',
                 },
               },
               {
@@ -41,7 +49,7 @@ export default function About() {
                 name: 'How long has ACG been operating?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: "Avalon Capital Group was registered in March 2025 and has been operating since. Both divisions - Vantara and ADA - have active client engagements and completed transactions since launch. The ACG website itself is the primary proof of concept for ADA's methodology: built, migrated, and grown to 29 indexed pages and over 1,100 impressions in seven weeks with no paid advertising.",
+                  text: "Avalon Capital Group was registered in March 2025 and has been operating since. ADA and Vantara both take on clients.",
                 },
               },
               {
@@ -57,7 +65,7 @@ export default function About() {
                 name: 'What kinds of businesses does ADA work with?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'ADA works with businesses that are serious about growth and understand that their digital presence is either an asset or a liability - there is no neutral. The typical ADA client is an established service business: professional services firms, construction and civil companies, fleet and logistics operators, medical and specialist practices, or B2B businesses with a real offer and a real market. What they share is not a category but a mindset - they have stopped accepting that their website exists without generating anything, and they want that fixed properly. Most are based in KwaZulu-Natal or broader South Africa. Geography is not the filter. Seriousness is.',
+                  text: 'Mostly service businesses: construction and renovation, fleet companies, logistics and transport, professional services, property and retail. ADA is based in Pietermaritzburg and works with businesses anywhere in South Africa.',
                 },
               },
               {
@@ -65,7 +73,7 @@ export default function About() {
                 name: 'How do I know which division is relevant to me?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: "If you're looking to buy a vehicle, in South Africa or from abroad, and want someone working in your interest, Vantara is the entry point. If your business needs a website that ranks on Google, converts visitors into clients, or digital infrastructure that generates consistent leads, ADA is the entry point. If you're not sure, one conversation is enough to know. The divisions are different businesses but the standard of work is the same, and the question of fit usually answers itself within the first few minutes.",
+                  text: "Buying a vehicle in South Africa? Talk to Vantara. Want more customers, a website, ads or a system to run your business? Talk to ADA. Not sure? Send a message and we will point you the right way.",
                 },
               },
             ],
@@ -139,23 +147,23 @@ export default function About() {
         <section aria-labelledby="about-heading">
           <div className="section-label">Who We Are</div>
           <h2 className="section-title" id="about-heading">A group built on<br /><em>doing the work.</em></h2>
-          <p className="section-body">Avalon Capital Group is a Pietermaritzburg-based business group with two active divisions: Vantara, which sources and negotiates vehicles for buyers, and ADA, which builds websites and digital systems for businesses. Both operate independently. Both are run to the same standard.</p>
+          <p className="section-body">Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.</p>
 
           <div className="philosophy-grid" style={{marginTop:'72px'}}>
             <div className="philosophy-item">
               <div className="philosophy-num">01</div>
-              <div className="philosophy-title">Established Presence</div>
-              <div className="philosophy-desc">Avalon Capital Group has an active client base across both divisions, with transactions and digital projects delivered across KwaZulu-Natal and beyond.</div>
+              <div className="philosophy-title">Based In Pietermaritzburg</div>
+              <div className="philosophy-desc">We meet people in person across KwaZulu-Natal and work with clients anywhere in South Africa.</div>
             </div>
             <div className="philosophy-item">
               <div className="philosophy-num">02</div>
-              <div className="philosophy-title">Multi-Industry Reach</div>
-              <div className="philosophy-desc">From vehicle acquisition to AI automation, our divisions operate in distinct markets, giving the group resilience, breadth, and multiple revenue channels.</div>
+              <div className="philosophy-title">Two Separate Businesses</div>
+              <div className="philosophy-desc">ADA is for businesses that want more customers. Vantara is for people buying a vehicle. You only deal with the one you need.</div>
             </div>
             <div className="philosophy-item">
               <div className="philosophy-num">03</div>
-              <div className="philosophy-title">Results-First Culture</div>
-              <div className="philosophy-desc">We are measured by client outcomes, not by activity. Every engagement is judged on the value it creates, for the client and for the group.</div>
+              <div className="philosophy-title">Judged On The Result</div>
+              <div className="philosophy-desc">What counts is whether the calls came in, or whether you got the right vehicle at a fair price.</div>
             </div>
           </div>
         </section>
@@ -181,22 +189,17 @@ export default function About() {
             <p className="overline">Founder &amp; Principal</p>
             <h2 className="founder-name">Luyanda<span>Ngubo</span></h2>
             <div className="title-tags">
-              <span className="tag">Strategic Operator</span>
-              <span className="tag">Deal Structuring</span>
-              <span className="tag">Commercial Leverage</span>
+              <span className="tag">Founder, ADA</span>
+              <span className="tag">Founder, Vantara</span>
             </div>
             <div className="gold-divider"></div>
-            <blockquote className="founder-quote">
-              &ldquo;I find where the money is moving, position my clients inside it, and engineer outcomes that pay.&rdquo;
-            </blockquote>
             <p className="founder-bio">
-              Avalon didn&apos;t start with capital. It started with a vision I carried for four years without knowing how to build it.<br /><br />
-              No business background. No family money. Just a picture in my head of what was possible: an ecosystem where each venture feeds the next, where Business A supports B, and C funds A. Self-sustaining. Compounding.<br /><br />
+              Avalon started with a vision I carried for four years without knowing how to build it.<br /><br />
+              No family money. Just a picture in my head of what was possible.<br /><br />
               The gap between that vision and today was filled with exposure, trial, and learning in environments I had no obvious right to be in. That&apos;s not a weakness. That&apos;s the credential.
             </p>
             <div className="metrics">
-              <div className="metric-item"><strong>R3M+</strong> in transactions facilitated</div>
-              <div className="metric-item">Vantara and ADA - built to feed each other</div>
+              <div className="metric-item">Runs ADA and Vantara himself</div>
               <div className="metric-item">Built in KwaZulu-Natal. Playing a bigger game.</div>
             </div>
             <div className="cta-row">
@@ -215,23 +218,23 @@ export default function About() {
         <section aria-labelledby="divisions-heading">
           <div className="section-label">Our Divisions</div>
           <h2 className="section-title" id="divisions-heading">Two businesses.<br /><em>One standard.</em></h2>
-          <p className="section-body">Avalon Capital Group operates through two active businesses, with a third on the way. Vantara works exclusively for vehicle buyers. ADA builds digital revenue systems for South African businesses. Vuma, a business-documents platform, is coming soon. Each division operates independently, held to the same standard.</p>
+          <p className="section-body">ADA works for businesses that want more customers. Vantara works for people buying a vehicle. Vuma, for business documents, is coming soon.</p>
 
           <div className="divisions-list">
             <Link className="division-row" href="/vantara">
               <div>
-                <div className="division-role">Acquisition &amp; Brokerage</div>
+                <div className="division-role">Help Buying a Vehicle</div>
                 <div className="division-name">Vantara</div>
               </div>
-              <div className="division-desc">Sources, verifies, and negotiates vehicle purchases for buyers, in South Africa or from abroad.</div>
+              <div className="division-desc">Finds the vehicle, checks it, negotiates the price and sorts out the paperwork.</div>
               <div className="division-arrow">→</div>
             </Link>
             <a className="division-row" href="https://adagrowth.co.za">
               <div>
-                <div className="division-role">Marketing &amp; Systems</div>
+                <div className="division-role">Ads, Websites &amp; Systems</div>
                 <div className="division-name">ADA</div>
               </div>
-              <div className="division-desc">AI-powered digital infrastructure for businesses. Websites that convert. Automation that reduces manual work. SEO that compounds. Systems that grow the business while the owner focuses on what matters.</div>
+              <div className="division-desc">Google and Facebook ads, Google listings, websites, and systems that keep jobs, quotes and stock in one place.</div>
               <div className="division-arrow">→</div>
             </a>
             <div className="division-row" style={{opacity:0.55, cursor:'default', pointerEvents:'none'}}>
@@ -256,19 +259,25 @@ export default function About() {
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
                 What is Avalon Capital Group?
               </summary>
-              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Avalon Capital Group is a South African business group operating through two divisions. Vantara handles vehicle acquisition advisory, sourcing and negotiating vehicle purchases for buyers in South Africa or from abroad. ADA builds digital infrastructure for businesses, websites that rank on Google, convert visitors into clients, and keep working without ongoing ad spend. The group is based in KwaZulu-Natal and operates across South Africa.</p>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa. Avalon Capital Group (Pty) Ltd is the registered company behind both.</p>
+            </details>
+            <details style={{borderTop:'1px solid var(--border)', padding:'24px 0'}}>
+              <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
+                Is Avalon Capital Group an investment company or a brokerage?
+              </summary>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>No. The name can sound that way, but Avalon Capital Group is not an investment company or a brokerage. We do not manage money, take investments or sell financial products. We run two businesses: ADA, which does ads, websites and business systems, and Vantara, which helps people buy vehicles.</p>
             </details>
             <details style={{borderTop:'1px solid var(--border)', padding:'24px 0'}}>
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
                 Who is behind ACG?
               </summary>
-              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Avalon Capital Group was founded by Luyanda Ngubo, a KwaZulu-Natal operator with a background spanning automotive dealership operations, commodity brokerage, and direct business development. Avalon was built on the thesis that a deal ecosystem - where each venture feeds the next - is more resilient and more valuable than a single business. Luyanda runs both divisions directly, which means every client engagement at Vantara and ADA has the same person accountable for the outcome.</p>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Luyanda Ngubo, the founder. He spent three years selling cars on a dealership floor in Pietermaritzburg before starting the group. He runs ADA and Vantara himself, so you deal with the same person throughout.</p>
             </details>
             <details style={{borderTop:'1px solid var(--border)', padding:'24px 0'}}>
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
                 How long has ACG been operating?
               </summary>
-              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Avalon Capital Group was registered in March 2025 and has been operating since. Both divisions - Vantara and ADA - have active client engagements and completed transactions since launch. The ACG website itself is the primary proof of concept for ADA&apos;s methodology: built, migrated, and grown to 29 indexed pages and over 1,100 impressions in seven weeks with no paid advertising.</p>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Avalon Capital Group was registered in March 2025 and has been operating since. ADA and Vantara both take on clients.</p>
             </details>
             <details style={{borderTop:'1px solid var(--border)', padding:'24px 0'}}>
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
@@ -280,13 +289,13 @@ export default function About() {
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
                 What kinds of businesses does ADA work with?
               </summary>
-              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>ADA works with businesses that are serious about growth and understand that their digital presence is either an asset or a liability - there is no neutral. The typical ADA client is an established service business: professional services firms, construction and civil companies, fleet and logistics operators, medical and specialist practices, or B2B businesses with a real offer and a real market. What they share is not a category but a mindset - they have stopped accepting that their website exists without generating anything, and they want that fixed properly. Most are based in KwaZulu-Natal or broader South Africa. Geography is not the filter. Seriousness is.</p>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Mostly service businesses: construction and renovation, fleet companies, logistics and transport, professional services, property and retail. ADA is based in Pietermaritzburg and works with businesses anywhere in South Africa.</p>
             </details>
             <details style={{borderTop:'1px solid var(--border)', padding:'24px 0', borderBottom:'1px solid var(--border)'}}>
               <summary style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'20px', cursor:'pointer', listStyle:'none', color:'var(--text-light, #F0EDE8)'}}>
                 How do I know which division is relevant to me?
               </summary>
-              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>If you&apos;re looking to buy a vehicle, in South Africa or from abroad, and want someone working in your interest, Vantara is the entry point. If your business needs a website that ranks on Google, converts visitors into clients, or digital infrastructure that generates consistent leads, ADA is the entry point. If you&apos;re not sure, one conversation is enough to know. The divisions are different businesses but the standard of work is the same, and the question of fit usually answers itself within the first few minutes.</p>
+              <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.8, marginTop:'16px'}}>Buying a vehicle in South Africa? Talk to Vantara. Want more customers, a website, ads or a system to run your business? Talk to ADA. Not sure? Send a message and we will point you the right way.</p>
             </details>
           </div>
         </section>
@@ -296,7 +305,7 @@ export default function About() {
           <div style={{border:'1px solid var(--border)', padding:'64px 40px', maxWidth:'600px', margin:'0 auto'}}>
             <div className="section-label" style={{justifyContent:'center', marginBottom:'20px'}}>Get in Touch</div>
             <h2 style={{fontFamily:"'Cormorant Garamond',serif", fontSize:'34px', fontWeight:300, marginBottom:'16px'}}>Interested in working<br />with the group?</h2>
-            <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, marginBottom:'32px'}}>Whether it&apos;s a vehicle or a digital system: every conversation starts the same way.</p>
+            <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, marginBottom:'32px'}}>Whether it&apos;s a vehicle or more customers, send us a message.</p>
             <Link className="btn-primary" href="/contact" style={{color:'#141414'}}>Start a Conversation</Link>
           </div>
         </section>

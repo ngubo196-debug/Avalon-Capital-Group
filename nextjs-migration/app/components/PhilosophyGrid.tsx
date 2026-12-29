@@ -50,18 +50,18 @@ export default function PhilosophyGrid() {
     <div className="philosophy-grid" ref={containerRef}>
       <div className="philosophy-item">
         <div className="philosophy-num">01</div>
-        <div className="philosophy-title">Advisory Before Transaction</div>
-        <div className="philosophy-desc">We never push for a deal that isn&apos;t right for the client. Our value is in understanding your situation fully before we structure anything.</div>
+        <div className="philosophy-title">Honest From The Start</div>
+        <div className="philosophy-desc">You get a straight answer, even when it means we don&apos;t get the work.</div>
       </div>
       <div className="philosophy-item">
         <div className="philosophy-num">02</div>
-        <div className="philosophy-title">Precision in Execution</div>
-        <div className="philosophy-desc">Every deal, every system, every campaign is built with intent. No wasted motion. No misaligned outcomes. We deliver what we commit to.</div>
+        <div className="philosophy-title">Agreed Up Front</div>
+        <div className="philosophy-desc">You know what we&apos;re doing and what it costs before we start.</div>
       </div>
       <div className="philosophy-item">
         <div className="philosophy-num">03</div>
-        <div className="philosophy-title">Long-Term Value</div>
-        <div className="philosophy-desc">We measure success by the value created after the transaction, not by the commission before it. Our clients return because results compound.</div>
+        <div className="philosophy-title">One Person To Call</div>
+        <div className="philosophy-desc">You deal with the same person from the first message to the finished job.</div>
       </div>
     </div>
   );

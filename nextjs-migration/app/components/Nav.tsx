@@ -31,7 +31,7 @@ export default function Nav() {
           <li><Link id="nav-vantara" href="/vantara" style={activeStyle('/vantara')}>Vantara</Link></li>
           <li><a id="nav-ada" href="https://adagrowth.co.za">ADA</a></li>
           <li><Link id="nav-contact" href="/contact" style={activeStyle('/contact')}>Contact</Link></li>
-          <li><a id="nav-offers" href="https://adagrowth.co.za/offers">Offers</a></li>
+          <li><a id="nav-offers" href="https://adagrowth.co.za/#pricing">ADA Pricing</a></li>
         </ul>
         <Link className="nav-cta" href="/contact">Enquire</Link>
         <div
@@ -70,7 +70,7 @@ export default function Nav() {
           )}
         </div>
         <Link href="/contact" style={activeStyle('/contact')} onClick={() => setMenuOpen(false)}>Contact / Enquire</Link>
-        <a href="https://adagrowth.co.za/offers" onClick={() => setMenuOpen(false)}>Offers</a>
+        <a href="https://adagrowth.co.za/#pricing" onClick={() => setMenuOpen(false)}>Offers</a>
       </nav>
     </>
   );

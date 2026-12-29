@@ -180,7 +180,7 @@ export default function ContactContent() {
               <div>
                 <div className="contact-block-label">The Group</div>
                 <div className="contact-block-value">Avalon Capital Group</div>
-                <div className="contact-block-sub">Durban, KwaZulu-Natal, South Africa</div>
+                <div className="contact-block-sub">Pietermaritzburg, KwaZulu-Natal, South Africa</div>
               </div>
               <div style={{height:'1px', background:'var(--border)'}}></div>
               <div>
@@ -188,11 +188,11 @@ export default function ContactContent() {
                 <Link href="/vantara" style={{display:'block', textDecoration:'none'}}>
                   <div className="contact-block-value" style={{cursor:'pointer'}}>Vantara</div>
                 </Link>
-                <div className="contact-block-sub">Sources and negotiates vehicle purchases for buyers.</div>
+                <div className="contact-block-sub">Helps people buy vehicles in South Africa.</div>
                 <a href="https://adagrowth.co.za" style={{display:'block', textDecoration:'none'}}>
                   <div className="contact-block-value" style={{marginTop:'18px', cursor:'pointer'}}>ADA</div>
                 </a>
-                <div className="contact-block-sub">AI-powered digital infrastructure for businesses.</div>
+                <div className="contact-block-sub">Ads, websites and business systems.</div>
                 <div className="contact-block-value" style={{marginTop:'18px', opacity:0.55, cursor:'default'}}>Vuma</div>
                 <div className="contact-block-sub" style={{opacity:0.55}}>AI-generated quotes, invoices, and compliance documents for South African contractors. Coming soon.</div>
               </div>
@@ -206,7 +206,7 @@ export default function ContactContent() {
               <div style={{height:'1px', background:'var(--border)'}}></div>
               <div style={{border:'1px solid var(--border)', padding:'24px'}}>
                 <div style={{fontSize:'9px', letterSpacing:'0.2em', textTransform:'uppercase', color:'var(--gold-dim)', marginBottom:'10px'}}>Response Time</div>
-                <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, fontStyle:'italic'}}>&ldquo;We help first. We transact second. Every engagement begins with understanding, not selling.&rdquo;</p>
+                <p style={{fontSize:'13px', color:'var(--text-muted)', lineHeight:1.8, fontStyle:'italic'}}>We reply to every enquiry within 24 hours.</p>
               </div>
             </div>
           </div>

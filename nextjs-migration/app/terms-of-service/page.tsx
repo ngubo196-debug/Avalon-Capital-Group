@@ -34,7 +34,7 @@ export default function TermsOfService() {
             },
             {
               num: '2. Scope of services',
-              body: 'ADA provides digital marketing, web development, SEO, and related services. Vantara provides business acquisition facilitation, brokerage, and strategic connector services. Services delivered are defined in the applicable proposal or service agreement accepted by the client.'
+              body: 'ADA provides digital marketing, web development, SEO, and related services. Vantara provides vehicle buying assistance: sourcing, checking, negotiation and paperwork. Services delivered are defined in the applicable proposal or service agreement accepted by the client.'
             },
             {
               num: '3. What is not included',
@@ -75,7 +75,7 @@ export default function TermsOfService() {
               <span style={{display:'block', width:'24px', height:'1px', background:'var(--gold)', flexShrink:0}}></span>
               9. Contact
             </div>
-            <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.9}}>Avalon Capital Group (Pty) Ltd &middot; Durban, KwaZulu-Natal, South Africa &middot; <a href="mailto:hello@avaloncapitalgroup.co.za" style={{color:'var(--gold)', textDecoration:'none'}}>hello@avaloncapitalgroup.co.za</a></p>
+            <p style={{fontSize:'14px', color:'var(--text-muted)', lineHeight:1.9}}>Avalon Capital Group (Pty) Ltd &middot; Pietermaritzburg, KwaZulu-Natal, South Africa &middot; <a href="mailto:hello@avaloncapitalgroup.co.za" style={{color:'var(--gold)', textDecoration:'none'}}>hello@avaloncapitalgroup.co.za</a></p>
           </div>
 
         </div>
@@ -88,13 +88,13 @@ export default function TermsOfService() {
             <li><Link href="/" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--text-dim)', textDecoration:'none'}}>Home</Link></li>
             <li><Link href="/vantara" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--text-dim)', textDecoration:'none'}}>Vantara</Link></li>
             <li><a href="https://adagrowth.co.za" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--text-dim)', textDecoration:'none'}}>ADA</a></li>
-            <li><a href="https://adagrowth.co.za/offers" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--text-dim)', textDecoration:'none'}}>Offers</a></li>
+            <li><a href="https://adagrowth.co.za/#pricing" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--text-dim)', textDecoration:'none'}}>ADA Pricing</a></li>
             <li><Link href="/privacy-policy" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--gold)', textDecoration:'none'}}>Privacy Policy</Link></li>
             <li><Link href="/terms-of-service" style={{fontSize:'10px', letterSpacing:'0.18em', textTransform:'uppercase', color:'var(--gold)', textDecoration:'none'}}>Terms of Service</Link></li>
           </ul>
           <div style={{fontSize:'11px', color:'var(--text-dim)'}}>© 2026 Avalon Capital Group</div>
           <div style={{width:'100%', paddingTop:'20px', borderTop:'1px solid var(--border)', marginTop:'4px'}}>
-            <p style={{fontSize:'11px', color:'var(--text-dim)', marginBottom:'8px'}}>Avalon Capital Group (Pty) Ltd &middot; Reg. No. 2025/671885/07 &middot; Durban, KwaZulu-Natal, South Africa</p>
+            <p style={{fontSize:'11px', color:'var(--text-dim)', marginBottom:'8px'}}>Avalon Capital Group (Pty) Ltd &middot; Reg. No. 2025/671885/07 &middot; Pietermaritzburg, KwaZulu-Natal, South Africa</p>
             <p style={{fontSize:'12px', color:'var(--text-dim)', lineHeight:1.7}}>Avalon Capital Group does not provide financial, investment, or legal advice. All information shared is for general informational purposes only. Clients are encouraged to consult with licensed professionals before making any investment or business decisions.</p>
           </div>
         </footer>

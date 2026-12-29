@@ -4,9 +4,9 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.avaloncapitalgroup.co.za'),
-  title: 'Avalon Capital Group | South African Business Group',
+  title: 'Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
   description:
-    'Avalon Capital Group is a South African business group. Vantara advises vehicle buyers, and ADA is the group marketing and systems division.',
+    'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
   icons: {
     // favicon.ico is added by Next's file convention; the rest are listed here
     // because an explicit icons entry overrides the icon.png and apple-icon.png conventions.
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    images: ['https://avaloncapitalgroup.co.za/og-image.jpg'],
+    images: ['https://www.avaloncapitalgroup.co.za/og-image.jpg'],
   },
 };
 
@@ -48,7 +48,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               name: 'Avalon Capital Group',
               legalName: 'Avalon Capital Group (Pty) Ltd',
               identifier: '2025/671885/07',
-              description: 'Avalon Capital Group runs two businesses: Vantara, a car buying advisor that works only for the buyer, and ADA, the group marketing and systems division (adagrowth.co.za). Based in Pietermaritzburg, KwaZulu-Natal.',
+              description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
               url: 'https://www.avaloncapitalgroup.co.za',
               logo: 'https://www.avaloncapitalgroup.co.za/assets/acg-logo.jpg',
               image: 'https://www.avaloncapitalgroup.co.za/og-image.jpg',
@@ -56,7 +56,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               email: 'hello@avaloncapitalgroup.co.za',
               sameAs: [
                 'https://www.linkedin.com/company/avalon-capital-group',
-                'https://adagrowth.co.za',
+              ],
+              subOrganization: [
+                {
+                  '@type': 'Organization',
+                  '@id': 'https://adagrowth.co.za/#org',
+                  name: 'ADA (Asset Development Automation)',
+                  url: 'https://adagrowth.co.za',
+                },
+                {
+                  '@type': 'Organization',
+                  '@id': 'https://www.avaloncapitalgroup.co.za/vantara#vantara',
+                  name: 'Vantara',
+                  url: 'https://www.avaloncapitalgroup.co.za/vantara',
+                },
               ],
             }),
           }}
@@ -86,7 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 'KwaZulu-Natal business market',
                 'Cold outreach and client acquisition',
               ],
-              description: 'Luyanda Ngubo is the founder of Avalon Capital Group, which runs Vantara (car buying advisory for buyers in South Africa and abroad) and ADA (the group marketing and systems division, at adagrowth.co.za).',
+              description: 'Luyanda Ngubo is the founder of Avalon Capital Group in Pietermaritzburg. He runs ADA (Google and Facebook ads, websites and business systems) and Vantara (help with buying vehicles in South Africa).',
             }),
           }}
         />
@@ -99,7 +112,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               '@context': 'https://schema.org',
               '@type': 'LocalBusiness',
               name: 'Avalon Capital Group',
-              description: 'Avalon Capital Group runs two businesses: Vantara, a car buying advisor that works only for the buyer, and ADA, the group marketing and systems division (adagrowth.co.za). Based in Pietermaritzburg, KwaZulu-Natal.',
+              description: 'Avalon Capital Group is a Pietermaritzburg company with two businesses. ADA runs Google and Facebook ads and builds websites and business systems. Vantara helps people buy vehicles in South Africa.',
               url: 'https://www.avaloncapitalgroup.co.za',
               telephone: '+27712205313',
               email: 'hello@avaloncapitalgroup.co.za',

@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import ContactContent from './ContactContent';
 
 export const metadata: Metadata = {
-  title: 'Contact Avalon Capital Group | South African Business Group',
-  description: 'Reach Avalon Capital Group directly via WhatsApp or email. Whether it is a deal, a project, or a partnership, every great result begins with a conversation.',
+  title: 'Contact Avalon Capital Group | ADA and Vantara | Pietermaritzburg',
+  description: 'Contact Avalon Capital Group in Pietermaritzburg by WhatsApp, phone or email. ADA for ads, websites and business systems. Vantara for help buying a vehicle.',
   alternates: { canonical: 'https://www.avaloncapitalgroup.co.za/contact' },
 };
 
